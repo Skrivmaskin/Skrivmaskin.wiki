@@ -38,7 +38,7 @@ Could support declaring that a variable only has a few options. For example:
 
 Run view could then offer a drop down list so that the user can easily set that up.
 
-### Complex variables
+### Dependent variables
 
 Not sure we have the need to type variables but it seems like IF..THEN..ELSIF..ELSE..END could be implemented in terms of strings within variable declaration blocks. For example:
 
