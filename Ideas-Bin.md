@@ -2,7 +2,9 @@
 
 Please add ideas with some context (if needed) below. Once an idea becomes something we definitely want to do, we can promote it into the Issues page and track it.
 
-Try to attribute (with square braces), whether the idea is something about the Sample App or Core.
+Try to attribute (with braces and brackets), whether the idea is something about the Sample App or Core, and who came up with it.
+
+If this gets huge I'll pull it out into a sidebar.
 
 # Ideas
 
