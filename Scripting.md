@@ -30,6 +30,8 @@ We get to choose this format and it's pretty easy to do - it's just a bracket co
 
 Could support syntax for including header files so that users can build up repositories of reusable components that they can then thread together.
 
+You could go quite far with this, for example, users could use includes to separate out their files into projects like in the original samples. My proposal there would be that those nodes would show up as read only in the design view (in the sample app), and Design -> Script conversion would detect changes and have to rewrite the data inline. You'll notice the design view deliberately supports IEquatable already for caching at compilation, but conversion back to Script format could utilise it also.
+
 ### Multiple choice
 
 Could support declaring that a variable only has a few options. For example:
