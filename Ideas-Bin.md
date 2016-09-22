@@ -16,25 +16,7 @@ Then the user could collapse everything at a certain level and check that the te
 
 ### [Core] Support for a full scripting language instead of JSON (Oliver)
 
-For example, instead of using JSON, the input format for the design project could be a script that compiles into a design tree.
-
-We get to choose this format and it's pretty easy to do - it's just a bracket counter - but as an example format:
-
-@begin
-@vars
-define BRAND "Which brand do you want to generate for?" "The Samson Brothers"
-define BRAND variant Possessive "The Samson Brothers'" -- Use this to deal with grammatical variants
-@endvars
-@seq
-Some free text here.
-@choice
-This might insert this for the [BRAND].
-Or maybe the [BRAND] might get this sentence.
-@endchoice
-@br -- paragraph break
-Some final remarks.
-@endseq
-@end
+Branched out into a new page - see Scripting.
 
 ### [Core] Support for IF..THEN..ELSIF..ELSE and typed variables (Oliver)
 
