@@ -1,8 +1,10 @@
+# Intro
+
 Hello team.
 
 Welcome to the Skrivmaskin Wiki.
 
-We can use this as a bit of an ideas bin, plus to divide work between people.
+We can use the Ideas Bin page to put our future visions in and ignite a discussion (not sure how to do that here yet).
 
 Please write in English where possible!
 
