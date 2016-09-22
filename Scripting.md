@@ -46,3 +46,9 @@ Not sure we have the need to type variables but it seems like IF..THEN..ELSIF..E
     define GENDER ("Male"|"Female"|"Attack Helicopter")
     define GENDERPRONOUN IF GENDER = "Male" THEN "He" ELSIF GENDER = "Female" THEN "She" ELSE "Ze" END
     @endvars
+
+### Frameworks and Samples to consider
+
+1. Roll your own. This will be fairly efficient, given the fairly tight example syntax above, you can make a lot of assumptions about lines and first characters. You may need an escape on the first character (for text input) but it actually might be the best way to do this. Don't forget comments though. This is quite possible the best option though. Empty lines should be kept around as "invisible comments" or something.
+2. Irony. I've measured the performance of Irony a bit and to be honest it might be a little lacking. 11ms to parse a fairly simple input. So in the case of compilation from design to compiled trees, that will require a caching layer over the top, which is fine - I was going to do that anyway, but for a multi line thing, it will need some experimentation to ensure that it's not prohibitively slow. We cannot block the UI thread for too long if we are going to provide a "Script" pane/view for example, so would either need to send compilation out to worker threads to deal or maybe something smarter.
+3. SourceEditor. This is a Xamarin sample I think. It may help with syntax highlighting but I am not sure it will give us the parser per se.
