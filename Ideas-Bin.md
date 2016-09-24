@@ -21,3 +21,7 @@ Branched out into a new page - see Scripting.
 ### [Core] Support for IF..THEN..ELSIF..ELSE and typed variables (Oliver)
 
 This needs thought! Some thoughts in Scripting as well, as I think it could be a decent reason to convert to a different format from JSON.
+
+### [Core] Inactive Design nodes (Oliver)
+
+Instead of/as well as doing comments, we could just make nodes go dark.
