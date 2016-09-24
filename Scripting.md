@@ -49,7 +49,7 @@ Not sure we have the need to type variables but it seems like IF..THEN..ELSIF..E
     define GENDERPRONOUN IF GENDER = "Male" THEN "He" ELSIF GENDER = "Female" THEN "She" ELSE "Ze" END
     @endvars
 
-### Frameworks and Samples to consider
+## Frameworks and Samples to consider
 
 1. Roll your own. This will be fairly efficient, given the fairly tight example syntax above, you can make a lot of assumptions about lines and first characters. You may need an escape on the first character (for text input) but it actually might be the best way to do this. Don't forget comments though. This is quite possible the best option though. Empty lines should be kept around as "invisible comments" or something.
 2. Irony. I've remeasured performance of this, and actually <100ms for our test project may be ok. A caching layer might still be worth it, or using threads to do some of the work.
