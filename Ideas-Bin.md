@@ -25,3 +25,15 @@ This needs thought! Some thoughts in Scripting as well, as I think it could be a
 ### [Core] Inactive Design nodes (Oliver)
 
 Instead of/as well as doing comments, we could just make nodes go dark.
+
+### [Sample App] Start from existing copy and reverse engineer the template/project from that (Jonas)
+
+The idea goes roughly like this:
+1. Paste in some existing text.
+2. Hit some button/menu item to split by "." or something to convert into a sequential.
+3. Highlight some word and hit "Convert to variable" and then it'll help you make that into a variable definition.
+4. Highlight an existing sentence (text node) or a phrase within a sentence and hit "Convert to choice" and it'll ask you for synonyms.
+
+So you can ultimately start from one rough outline of how you want it to look and end up with the template for hundreds.
+
+This could be a decent v1 feature for Script mode.
