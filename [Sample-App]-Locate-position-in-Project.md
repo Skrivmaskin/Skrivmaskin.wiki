@@ -1,0 +1,1 @@
+Given a generated text, find where in the underlying project any given word came from. This will help with e.g. misstake corrections etc.
