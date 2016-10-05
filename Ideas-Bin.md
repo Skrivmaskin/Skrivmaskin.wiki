@@ -37,3 +37,8 @@ The idea goes roughly like this:
 So you can ultimately start from one rough outline of how you want it to look and end up with the template for hundreds.
 
 This could be a decent v1 feature for Script mode.
+
+### [Sample App] Locate source in Project from word in generated text 
+
+
+Given a generated text, find where in the underlying project any given word came from. This will help with e.g. misstake corrections etc.
