@@ -55,3 +55,9 @@ Not sure we have the need to type variables but it seems like IF..THEN..ELSIF..E
 2. Irony. I've remeasured performance of this, and actually <100ms for our test project may be ok. A caching layer might still be worth it, or using threads to do some of the work.
 3. SourceEditor. This is a Xamarin sample I think. It may help with syntax highlighting but I am not sure it will give us the parser per se.
 4. A combination of all three?
+
+## Notes and considerations
+
+1. Design tree supports inactive nodes, which is inherited (i.e. a choice can be inactive but all its sub nodes be active, however the parent wins this and during compilation, the entire choice gets excluded). How does that look in terms of the scripting language?
+2. Do we just exclude blank lines, but maintain a line number in the design node, in order to allow the user to have random blank lines in their script but not have to worry about them in design mode?
+3. Are comments just inactive text nodes?
