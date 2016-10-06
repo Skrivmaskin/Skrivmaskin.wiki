@@ -61,3 +61,7 @@ Not sure we have the need to type variables but it seems like IF..THEN..ELSIF..E
 1. Design tree supports inactive nodes, which is inherited (i.e. a choice can be inactive but all its sub nodes be active, however the parent wins this and during compilation, the entire choice gets excluded). How does that look in terms of the scripting language?
 2. Do we just exclude blank lines, but maintain a line number in the design node, in order to allow the user to have random blank lines in their script but not have to worry about them in design mode?
 3. Are comments just inactive text nodes?
+
+## Plan
+
+Getting this right is quite key so we want to involve everybody at an early stage. I was thinking if Jonas maybe could write a demo script file then we can go from there.
