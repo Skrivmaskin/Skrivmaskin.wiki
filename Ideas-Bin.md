@@ -43,3 +43,8 @@ This could be a decent v1 feature for Script mode.
 
 
 Given a generated text, find where in the underlying project any given word came from. This will help with e.g. misstake corrections etc.
+
+
+### [Design View] Progress tracking (Asa)
+
+The spec always comes with very strict requirements on text length, number of paragraphs, minimum frequency of certain key words etc. It would be good to have progress indicators in design view stating things like word count (probably something like mean/max/min), usage of keywords, number of paragraphs etc. 
