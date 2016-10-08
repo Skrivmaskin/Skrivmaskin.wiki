@@ -18,6 +18,10 @@ Then the user could collapse everything at a certain level and check that the te
 
 Branched out into a new page - see Scripting.
 
+### [Core] Support for multiple choice variables (Oliver)
+
+More in scripting on this idea. Plays well with the below.
+
 ### [Core] Support for IF..THEN..ELSIF..ELSE and typed variables (Oliver)
 
 This needs thought! Some thoughts in Scripting as well, as I think it could be a decent reason to convert to a different format from JSON.
@@ -38,22 +42,21 @@ So you can ultimately start from one rough outline of how you want it to look an
 
 This could be a decent v1 feature for Script mode.
 
-
 ### [Sample App] Locate source in Project from word in generated text (Asa)
 
-
 Given a generated text, find where in the underlying project any given word came from. This will help with e.g. misstake corrections etc.
-
 
 ### [Design View] Progress tracking (Asa)
 
 The spec always comes with very strict requirements on text length, number of paragraphs, minimum frequency of certain key words etc. It would be good to have progress indicators in design view stating things like word count (probably something like mean/max/min), usage of keywords, number of paragraphs etc. 
 
-
 ### [Core] Support for "synonym variable" (Asa)
 
-A global version of {synonym 1| synonym 2 | ...} that functions like a variable. E.g. I define RAT = {rat | pest | vermin }. The machine replaces RAT by any of the three at random. 
+A global version of {synonym 1| synonym 2 | ...} that functions like a variable. E.g. I define RAT = {rat | pest | vermin }. The machine replaces RAT by any of the three at random.
 
+### [Core] Support for macros (Oliver)
+
+A macro is an identifier for a piece of code that will be substituted in and executed every time. So, for example, you could have a synonym variable (the choice is made once and replaces the variable throughout) and a synonym macro (every time the macro is seen, a new choice is made).
 
 ### [Core] Language quality control (Asa)
 
