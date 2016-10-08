@@ -55,6 +55,8 @@ The spec always comes with very strict requirements on text length, number of pa
 A global version of {synonym 1| synonym 2 | ...} that functions like a variable. E.g. I define RAT = {rat | pest | vermin }. The machine replaces RAT by any of the three at random. 
 
 
-### [Design View] Language quality control (Asa)
+### [Core] Language quality control (Asa)
 
-A common critique from the editor is that language quality is poor due to e.g. repetition of certain words and sentences starting in the same way. Simple statistic on occurrences of most common words and sentence would help catch this. 
+A common critique from the editor is that language quality is poor due to e.g. repetition of certain words and sentences starting in the same way. Simple statistic on occurrences of most common words and sentence would help catch this.
+
+[Edit: (Oliver) I changed to Core since I think this is something that could be provided as a nice common service, and simply used by the Design View to provide a Status Bar or report.]
