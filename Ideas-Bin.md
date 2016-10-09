@@ -105,3 +105,21 @@ Choice:
      - We are cheeper than all competition. [Price]
  
 etc. 
+
+
+### [Core] Dependent variable with library function (Jonas)
+
+Have variables that 
+
+a) Have a value that is a function of the value of another variable.
+
+b) Way to save many value for many different values of master variable. 
+
+Say that the master variable it [CITY] and the slave variable is [PARK]. Then the value of [PARK] is a function of [CITY] and the template should contain multiple possibilities. Somewhere there would be a list like:
+
+New York -> Central Park
+London -> Hyde Park
+Stockholm -> Hummlegarden
+
+etc. 
+
