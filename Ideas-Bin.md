@@ -63,3 +63,39 @@ A macro is an identifier for a piece of code that will be substituted in and exe
 A common critique from the editor is that language quality is poor due to e.g. repetition of certain words and sentences starting in the same way. Simple statistic on occurrences of most common words and sentence would help catch this.
 
 [Edit: (Oliver) I changed to Core since I think this is something that could be provided as a nice common service, and simply used by the Design View to provide a Status Bar or report.]
+
+
+### [Core] Dynamic attribution controlled filtering (Asa)
+
+Ability to mark node with attributes which have the effect of marking the node as inActive if not set. 
+
+E.g. 
+
+Purpose:
+   - Price
+   - Features 
+
+Target audience:
+   - Family
+   - Young 
+   - Neutral
+
+
+Sequence:
+  Choice:
+     - We have many different add on features. [Feature]
+     - Our price is very low. [Price]
+  Choice:
+     - You can choose features like gps and kid seat. [Feature]
+     - We are cheeper than all competition. [Price]
+
+
+If Purpose is set to [Price] than the sequence would look like:
+
+Sequence:
+  Choice:
+     - Our price is very low. [Price]
+  Choice:
+     - We are cheeper than all competition. [Price]
+ 
+etc. 
