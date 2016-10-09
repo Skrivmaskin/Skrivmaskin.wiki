@@ -81,11 +81,10 @@ Target audience:
    - Neutral
 
 
-Sequence:
-  Choice:
+Choice:
      - We have many different add on features. [Feature]
      - Our price is very low. [Price]
-  Choice:
+Choice:
      - You can choose features like gps and kid seat. [Feature]
      - We are cheeper than all competition. [Price]
 
