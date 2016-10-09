@@ -82,19 +82,26 @@ Target audience:
 
 
 Choice:
+
      - We have many different add on features. [Feature]
+
      - Our price is very low. [Price]
+
 Choice:
+
      - You can choose features like gps and kid seat. [Feature]
+
      - We are cheeper than all competition. [Price]
 
 
 If Purpose is set to [Price] than the sequence would look like:
 
-Sequence:
-  Choice:
+Choice:
+
      - Our price is very low. [Price]
-  Choice:
+
+Choice:
+
      - We are cheeper than all competition. [Price]
  
 etc. 
