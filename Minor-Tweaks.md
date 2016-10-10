@@ -6,3 +6,6 @@ We should display name of variables as well as their value and description.
 
 # To do
 
+### [Design View] Move of variables (Jonas)
+
+For display purposes, it would be nice to be able to move around the variables. 
