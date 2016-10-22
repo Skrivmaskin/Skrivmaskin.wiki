@@ -102,7 +102,7 @@ Choice:
 
 Choice:
 
-     - We are cheeper than all competition. [Price]
+     - We are cheaper than all competition. [Price]
  
 etc. 
 
